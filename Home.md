@@ -5,7 +5,7 @@
 </head>
 <body>
 
-<h1 align=”center” font size=”14”>How to Make Your Bed?</font></h1>
+<h1 align=”center” font size=”14”>How to Make a Bed?</font></h1>
 <p>A bed is a piece of furniture in a home or a hotel, which is used as a place to sleep or relax. Most modern beds consist of a soft, cushioned mattress on a bed frame, the mattress resting either on a solid base.</p>
 <p>The various steps to make a bed are as follows:<br>
 
