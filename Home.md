@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>How to Make a Bed?</title >
+
 </head>
 <body>
 
